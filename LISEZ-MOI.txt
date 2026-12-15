@@ -1,0 +1,22 @@
+# Agenda D-Money — version Android et iPhone
+
+Cette version est une PWA (application web installable) : un seul site fonctionne sur Android et iOS.
+
+## Publication nécessaire
+Pour l'installer comme une application, hébergez le contenu de ce dossier sur un site HTTPS (par exemple GitHub Pages ou Netlify). Ne l'ouvrez pas directement depuis un fichier local : le mode installation et le service worker nécessitent HTTPS.
+
+## Android
+1. Ouvrir l'adresse HTTPS dans Chrome.
+2. Appuyer sur « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+## iPhone / iPad
+1. Ouvrir l'adresse HTTPS dans Safari.
+2. Appuyer sur Partager.
+3. Choisir « Sur l'écran d'accueil », puis « Ajouter ».
+
+## Limites des rappels
+Les rendez-vous sont enregistrés dans le stockage local du navigateur sur l'appareil utilisé. Les rappels de cette version vérifient l'heure lorsque l'application est ouverte. Ils ne garantissent pas une alerte à heure fixe lorsque l'application est complètement fermée.
+Pour des notifications planifiées fiables sur les deux plateformes, il faudra ajouter un service de notifications distant et une configuration supplémentaire.
+
+## Important
+Cette PWA n'est pas un APK Android ni une application iOS publiée dans l'App Store. Elle s'installe depuis le navigateur sur les deux plateformes.
